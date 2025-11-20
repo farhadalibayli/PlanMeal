@@ -1,4 +1,4 @@
-# Plan Meal - AI-Powered Meal Planning Application
+# Plan Meal 
 
 > A full-stack application that generates personalized weekly meal plans using React frontend and Java Spring Boot backend integrated with the Edamam Recipe Search API.
 
