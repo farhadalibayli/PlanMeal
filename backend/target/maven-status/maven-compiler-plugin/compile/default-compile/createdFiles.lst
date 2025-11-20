@@ -1,0 +1,10 @@
+com\mealplanner\dto\MealPlanDTO.class
+com\mealplanner\config\WebConfig.class
+com\mealplanner\dto\EdamamResponseDTO.class
+com\mealplanner\dto\RecipeSearchResponseDTO.class
+com\mealplanner\CorsConfig.class
+com\mealplanner\EdamamService.class
+com\mealplanner\dto\HitDTO.class
+com\mealplanner\RecipeController.class
+com\mealplanner\BackendApplication.class
+com\mealplanner\dto\RecipeDTO.class
